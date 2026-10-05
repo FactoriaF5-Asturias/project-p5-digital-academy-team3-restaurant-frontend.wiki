@@ -15,3 +15,4 @@ Aquí te explicaremos configuraciones, toma de decisiones e instrucciones y reso
 - [Testing](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Testing)
 - [Convenciones de código](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Convenciones-de-c%C3%B3digo)
 - [Contribuir](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Contribuir)
+- [FAQ y problemas comunes](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/FAQ-y-problemas-comunes)
