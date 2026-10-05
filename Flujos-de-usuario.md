@@ -17,9 +17,6 @@ El cliente navega la carta del restaurante, elige productos y realiza un pedido.
 7. El contador del carrito en el header se actualiza en tiempo real.
 8. La cantidad del selector se resetea a 1 y el cliente puede seguir añadiendo productos.
 
-**[captura: home con filtros, buscador y grid de productos]**
-**[captura: tarjeta con selector de cantidad]**
-
 ### Revisar el carrito y confirmar el pedido
 
 1. El cliente pulsa el icono del carrito en el header.
@@ -32,15 +29,10 @@ El cliente navega la carta del restaurante, elige productos y realiza un pedido.
 8. El carrito se vacía.
 9. La aplicación navega a `/order-success/:id` con el id del pedido recién creado.
 
-**[captura: vista del carrito con productos]**
-**[captura: carrito vacío]**
-
 ### Ver la confirmación del pedido
 
 1. La aplicación muestra la vista de confirmación con el número de pedido formateado (`#P5-<id>`).
 2. El cliente puede pulsar "Seguir comprando" para volver a la home.
-
-**[captura: vista de confirmación]**
 
 ---
 
@@ -61,9 +53,6 @@ El administrador gestiona la carta, los pedidos y los informes. Requiere autenti
 9. El backend responde con un token nuevo. La aplicación lo guarda en `localStorage`.
 10. La aplicación redirige a `/admin/products`.
 
-**[captura: login con error de cambio requerido]**
-**[captura: formulario de cambio de contraseña]**
-
 ### Acceder al panel de administración
 
 1. El administrador entra en `/login`.
@@ -74,8 +63,6 @@ El administrador gestiona la carta, los pedidos y los informes. Requiere autenti
 6. El administrador pulsa el icono de perfil en el header.
 7. El icono enlaza a `/admin/products`.
 8. La aplicación renderiza el panel de administración con el sidebar.
-
-**[captura: panel de administración con sidebar]**
 
 ### Gestionar productos
 
@@ -89,10 +76,6 @@ El administrador gestiona la carta, los pedidos y los informes. Requiere autenti
 8. Puede añadir un producto nuevo pulsando "Añadir producto". Se abre el mismo formulario vacío.
 9. Al guardar, la aplicación llama al backend y actualiza el listado.
 
-**[captura: listado de productos con acciones]**
-**[captura: formulario de producto]**
-**[captura: confirmación de eliminación]**
-
 ### Gestionar pedidos
 
 1. El administrador accede a `/admin/orders`.
@@ -101,16 +84,12 @@ El administrador gestiona la carta, los pedidos y los informes. Requiere autenti
 4. Puede consultar los detalles de un pedido.
 5. Puede cambiar el estado de un pedido.
 
-**[captura: listado de pedidos con filtros]**
-
 ### Consultar informes de ventas
 
 1. El administrador accede a `/admin/reports`.
 2. La aplicación muestra el resumen de ventas por día, mes, trimestre y año.
 3. El administrador puede solicitar la descarga del informe en PDF.
 4. La aplicación llama al backend y descarga el PDF.
-
-**[captura: vista de informes con resumen]**
 
 ---
 
@@ -129,9 +108,6 @@ El personal de cocina gestiona el estado de los pedidos. Requiere autenticación
 7. El icono enlaza a `/kitchen`.
 8. La aplicación renderiza el dashboard de cocina.
 
-**[captura: login de cocina]**
-**[captura: icono de perfil llevando a kitchen]**
-
 ### Gestionar pedidos en cocina
 
 1. El cocinero ve el listado de pedidos activos en el dashboard.
@@ -144,6 +120,3 @@ El personal de cocina gestiona el estado de los pedidos. Requiere autenticación
    - **Rechazar** un pedido pendiente.
 6. El cambio de estado se envía al backend con `PUT /api/v1/orders/:id/status`.
 7. El listado se actualiza automáticamente.
-
-**[captura: dashboard de cocina con pedidos]**
-**[captura: acciones sobre un pedido]**
