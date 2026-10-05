@@ -6,3 +6,4 @@ Aquí te explicaremos configuraciones, toma de decisiones e instrucciones y reso
 
 - [Primeros pasos](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Primeros-Pasos)
 - [Arquitectura](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Arquitectura)
+- [Rutas y funcionalidades](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team3-restaurant-frontend/wiki/Rutas-y-funcionalidades)
