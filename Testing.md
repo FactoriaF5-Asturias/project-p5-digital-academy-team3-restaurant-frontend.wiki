@@ -40,6 +40,7 @@ Generar cobertura:
 ```bash
 npm run test:coverage
 ```
+<img width="460" height="936" alt="test_coverage" src="https://github.com/user-attachments/assets/e3b00a61-5259-4134-b469-36fa1578759c" />
 
 Ejecutar pruebas end-to-end:
 
